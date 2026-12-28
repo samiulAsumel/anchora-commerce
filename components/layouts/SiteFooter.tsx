@@ -59,6 +59,7 @@ export function SiteFooter() {
           &copy; {new Date().getFullYear()} Anchora Commerce. A portfolio project — not affiliated with
           Shopify or any other company.
         </p>
+        <p className="text-xs text-foreground/60">Designed &amp; developed by samiulAsumel · Built with Claude Code</p>
       </Container>
     </footer>
   );

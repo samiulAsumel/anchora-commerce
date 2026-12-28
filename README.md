@@ -125,3 +125,7 @@ store in the system) — a real multi-tenant version would join staff to stores 
 ## License
 
 MIT
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
